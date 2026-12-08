@@ -257,3 +257,57 @@ body, button, input, textarea, select { font-family: 'Unbounded', sans-serif; }
 @media (max-width: 380px) {
   .hero-title { font-size: clamp(39px, 11vw, 48px) !important; }
 }
+
+
+/* MOBILE HERO — raise portrait to the top and let smaller project cards overlap it */
+@media (max-width: 600px) {
+  .hero-person {
+    top: 0 !important;
+    bottom: 0 !important;
+    height: 100% !important;
+    width: 125vw !important;
+  }
+
+  .hero-video {
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    transform: scale(1.28) translateY(-5%) !important;
+    transform-origin: center top !important;
+  }
+
+  .orbit {
+    top: 13% !important;
+    height: 118px !important;
+    left: -34% !important;
+    width: 168% !important;
+    z-index: 6 !important;
+  }
+
+  .orbit-card {
+    width: 126px !important;
+    height: 74px !important;
+    border-radius: 7px !important;
+  }
+
+  .orbit-track {
+    gap: 11px !important;
+  }
+
+  .orbit-card span {
+    font-size: 5.5px !important;
+    left: 6px !important;
+    bottom: 5px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-video {
+    transform: scale(1.22) translateY(-4%) !important;
+  }
+
+  .orbit-card {
+    width: 116px !important;
+    height: 68px !important;
+  }
+}
