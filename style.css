@@ -242,3 +242,18 @@ body, button, input, textarea, select { font-family: 'Unbounded', sans-serif; }
   .project-wide { width: auto; }
   .contact-main { gap: 25px; }
 }
+
+
+/* MOBILE HERO REFINEMENT — tighter top spacing and compact left-aligned title */
+@media (max-width: 600px) {
+  .hero-topline { top: 72px !important; }
+  .orbit { top: 10% !important; height: 145px !important; }
+  .hero-title-wrap { left: 5vw !important; bottom: 18% !important; max-width: 72vw !important; }
+  .hero-title { font-size: clamp(42px, 11.5vw, 64px) !important; line-height: .82 !important; letter-spacing: -.085em !important; }
+  .title-back { transform: translate(5px, -6px) !important; }
+  .title-second { margin-left: .42em !important; margin-top: .13em !important; font-size: .72em !important; }
+  .hero-kicker { margin-top: 10px !important; font-size: 6px !important; }
+}
+@media (max-width: 380px) {
+  .hero-title { font-size: clamp(39px, 11vw, 48px) !important; }
+}
