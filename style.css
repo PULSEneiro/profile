@@ -311,3 +311,44 @@ body, button, input, textarea, select { font-family: 'Unbounded', sans-serif; }
     height: 68px !important;
   }
 }
+
+
+/* FINAL MOBILE HERO — orbit cards aligned directly above the PULSE NEIRO title */
+@media (max-width: 600px) {
+  .orbit {
+    top: auto !important;
+    bottom: calc(18% + 78px) !important;
+    height: 78px !important;
+    left: -34% !important;
+    width: 168% !important;
+    z-index: 6 !important;
+    transform: rotate(-4deg) !important;
+  }
+
+  .orbit-card {
+    width: 116px !important;
+    height: 68px !important;
+    border-radius: 7px !important;
+  }
+
+  .orbit-track {
+    gap: 10px !important;
+  }
+
+  .orbit-card span {
+    font-size: 5px !important;
+    left: 6px !important;
+    bottom: 5px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .orbit {
+    bottom: calc(18% + 70px) !important;
+    height: 70px !important;
+  }
+  .orbit-card {
+    width: 106px !important;
+    height: 62px !important;
+  }
+}
